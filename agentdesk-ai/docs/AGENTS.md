@@ -47,7 +47,7 @@ Details: [GUARDRAILS.md](./GUARDRAILS.md) · [APPROVAL-FLOW.md](./APPROVAL-FLOW.
 
 Default server: `https://gitmcp.io/openai/codex`.
 
-## Mapping to `learn-agentic-ai-sdk`
+## Mapping to `learn-openai-agents-sdk`
 
 | Lab | AgentDesk |
 |-----|-----------|

@@ -45,4 +45,4 @@
 
 **Words to know:** `inputGuardrails`, `outputGuardrails`, tripwire
 
-**In the product:** AgentDesk input judge on reception; output SQL/refund checks. Overview: [learn-agentic-ai-sdk README](../README.md).
+**In the product:** AgentDesk input judge on reception; output SQL/refund checks. Overview: [Learning README](../README.md).

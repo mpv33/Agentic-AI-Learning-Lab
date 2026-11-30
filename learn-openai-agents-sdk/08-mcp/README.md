@@ -44,4 +44,4 @@
 
 **Words to know:** `hostedMcpTool`, `MCPServerStreamableHttp`, MCP
 
-**In the product:** AgentDesk Integrations page — hosted GitMCP plus streamable connect/disconnect. Overview: [learn-agentic-ai-sdk README](../README.md).
+**In the product:** AgentDesk Integrations page — hosted GitMCP plus streamable connect/disconnect. Overview: [Learning README](../README.md).

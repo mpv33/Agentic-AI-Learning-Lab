@@ -46,4 +46,4 @@ A fake **internet company** demo. Two patterns: ask a **refund expert as one too
 
 **Words to know:** `asTool`, `handoffs`, `history`
 
-**In the product:** AgentDesk reception hands off to Order/Refund/Analytics and calls refund/email as tools. Overview: [learn-agentic-ai-sdk README](../README.md).
+**In the product:** AgentDesk reception hands off to Order/Refund/Analytics and calls refund/email as tools. Overview: [Learning README](../README.md).

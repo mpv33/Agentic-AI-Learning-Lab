@@ -1,5 +1,5 @@
 {
-  "name": "learn-agentic-ai-sdk",
+  "name": "learn-openai-agents-sdk",
   "version": "1.0.0",
   "type": "module",
   "description": "Labs for the OpenAI Agents SDK (https://openai.github.io/openai-agents-js/) — 01–08 fundamentals → MCP",

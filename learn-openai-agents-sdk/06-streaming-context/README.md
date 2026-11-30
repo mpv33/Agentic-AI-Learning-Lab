@@ -43,4 +43,4 @@ See the answer **word by word** (like ChatGPT typing), and pass **extra data** (
 
 **Words to know:** `stream`, `toTextStream`, `context`
 
-**In the product:** AgentDesk SSE chat + JWT run context (`userId`, `role`, `customerId`). Overview: [learn-agentic-ai-sdk README](../README.md).
+**In the product:** AgentDesk SSE chat + JWT run context (`userId`, `role`, `customerId`). Overview: [Learning README](../README.md).

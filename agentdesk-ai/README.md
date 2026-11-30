@@ -2,7 +2,7 @@
 
 The product app in **[Agentic-AI-Learning-Lab](../README.md)**. A database-free support desk: five specialists (reception, orders, refunds, analytics, email) on the [OpenAI Agents SDK](https://openai.github.io/openai-agents-js/), behind a React dashboard.
 
-Every concept from [`../learn-agentic-ai-sdk`](../learn-agentic-ai-sdk/) labs **01–08** is implemented here — not as a demo overlay, as the actual product path.
+Every concept from [`../learn-openai-agents-sdk`](../learn-openai-agents-sdk/) labs **01–08** is implemented here — not as a demo overlay, as the actual product path.
 
 ## Quick start
 

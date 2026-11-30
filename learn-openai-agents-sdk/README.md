@@ -1,4 +1,4 @@
-# Learn Agentic AI SDK
+# Learn OpenAI Agents SDK
 
 Part of **[Agentic-AI-Learning-Lab](../README.md)**. Hands-on labs for the official **[OpenAI Agents SDK](https://openai.github.io/openai-agents-js/)**. Eight numbered folders, run in order **01 → 08**. Each folder is one lab: a small Node.js script plus a README.
 
@@ -9,7 +9,7 @@ Docs: [openai.github.io/openai-agents-js](https://openai.github.io/openai-agents
 ## Quick start
 
 ```bash
-cd learn-agentic-ai-sdk
+cd learn-openai-agents-sdk
 npm install
 cp .env.example .env   # set OPENAI_API_KEY here (this folder only)
 npm run module:01

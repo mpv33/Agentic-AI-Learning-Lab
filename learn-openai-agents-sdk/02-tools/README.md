@@ -36,4 +36,4 @@ npm run module:02
 
 **Words to know:** `tool`, `outputType`, `execute`, Zod
 
-**In the product:** AgentDesk order/refund/analytics tools use the same Zod + `execute` pattern. Overview: [learn-agentic-ai-sdk README](../README.md).
+**In the product:** AgentDesk order/refund/analytics tools use the same Zod + `execute` pattern. Overview: [Learning README](../README.md).

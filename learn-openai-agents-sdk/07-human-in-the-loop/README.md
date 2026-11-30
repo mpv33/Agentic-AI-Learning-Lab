@@ -36,4 +36,4 @@ Answer **y** or **n** when prompted.
 
 **Words to know:** `needsApproval`, `interruptions`, `approve`, `reject`
 
-**In the product:** AgentDesk Approval Center resumes interrupted refund/email runs. Overview: [learn-agentic-ai-sdk README](../README.md).
+**In the product:** AgentDesk Approval Center resumes interrupted refund/email runs. Overview: [Learning README](../README.md).

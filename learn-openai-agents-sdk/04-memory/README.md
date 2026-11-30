@@ -52,4 +52,4 @@ The agent **remembers earlier messages**. Two ways: keep history in your script,
 
 **Words to know:** `history`, `conversationId`
 
-**In the product:** AgentDesk chat threads store `agentHistory` in memory (optional OpenAI conversation id). Overview: [learn-agentic-ai-sdk README](../README.md).
+**In the product:** AgentDesk chat threads store `agentHistory` in memory (optional OpenAI conversation id). Overview: [Learning README](../README.md).

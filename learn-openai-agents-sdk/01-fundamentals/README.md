@@ -40,4 +40,4 @@ npm run module:01
 
 **Words to know:** `Agent`, `run`, `finalOutput`
 
-**In the product:** AgentDesk’s Reception Agent is this same `run()` loop. Overview: [learn-agentic-ai-sdk README](../README.md).
+**In the product:** AgentDesk’s Reception Agent is this same `run()` loop. Overview: [Learning README](../README.md).
