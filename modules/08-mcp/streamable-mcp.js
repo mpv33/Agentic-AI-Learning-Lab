@@ -1,4 +1,4 @@
-import '#lib/bootstrap.js';
+import '#load-env';
 import { Agent, run, MCPServerStreamableHttp } from '@openai/agents';
 
 const githubMcpSever = new MCPServerStreamableHttp({

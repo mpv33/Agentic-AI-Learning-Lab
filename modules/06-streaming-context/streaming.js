@@ -1,4 +1,4 @@
-import '#lib/bootstrap.js';
+import '#load-env';
 import { Agent, run } from '@openai/agents';
 
 const agent = new Agent({

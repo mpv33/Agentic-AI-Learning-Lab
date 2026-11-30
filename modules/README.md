@@ -18,4 +18,4 @@ This directory **is** the Agentic AI Learning Lab. Numbers `01`–`08` are the p
 
 Each module README (plain language): **What this module is** · **What you’ll learn** · **After you finish** · **What the code does** · **Run** · **Words to know**. Path: [docs/learning-path.md](../docs/learning-path.md).
 
-**Env:** `OPENAI_API_KEY` in repo root `.env` (loaded via `#lib/bootstrap.js`).
+**Env:** `OPENAI_API_KEY` in repo root `.env` (each script: `import '#load-env'`).

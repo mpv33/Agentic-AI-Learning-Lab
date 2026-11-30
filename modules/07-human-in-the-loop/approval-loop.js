@@ -1,4 +1,4 @@
-import '#lib/bootstrap.js';
+import '#load-env';
 import { Agent, tool, run } from '@openai/agents';
 import { z } from 'zod';
 import axios from 'axios';

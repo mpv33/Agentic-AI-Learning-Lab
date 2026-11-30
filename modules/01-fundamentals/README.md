@@ -28,7 +28,7 @@ Your first chatbot in a few lines: you create an agent, send a message, and prin
 - **Special trick:** variable `location` is `'us'` by default. If you set it to `'india'`, the agent uses a Namaste + hello-world style prompt; otherwise it just chats casually.  
 - **Message sent:** “Hey There, My name is Piyush Garg”  
 - **You see:** the reply printed in the terminal (`finalOutput`)  
-- **Setup:** `#lib/bootstrap.js` loads your API key from `.env`
+- **Setup:** `import '#load-env'` loads your API key from `.env`
 
 **Try it:** change `location` to `'india'`, run again, and compare replies.
 

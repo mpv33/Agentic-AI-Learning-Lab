@@ -64,7 +64,7 @@ npm run module:03b
 
 **Try this:** on 03b, ask for a refund vs a new plan — different routes.
 
-**Outcomes:** you can choose delegation-as-tool vs handoff; read `data/refunds.txt` after refunds.
+**Outcomes:** you can choose delegation-as-tool vs handoff; watch `[refund audit]` in the console after refunds.
 
 ---
 

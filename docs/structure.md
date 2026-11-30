@@ -1,11 +1,10 @@
 # Repository layout
 
-One rule: **all lessons live in `modules/`**. No duplicate entrypoints at the repo root.
+One rule: **all lessons live in `modules/`**. No duplicate entrypoints at the repo root (except env loader).
 
 ```text
+load-env.js                          ← loads repo root .env
 modules/01-fundamentals … 08-mcp   ← read README, run npm script
-lib/                                 ← .env + paths for every script
-data/                                ← demo side effects (e.g. refunds log)
 docs/                                ← you are here
 ```
 
@@ -13,14 +12,14 @@ docs/                                ← you are here
 
 So GitHub, your file tree, and [learning-path.md](learning-path.md) tell the same story. Folder names after the number describe the skill (`03-multi-agent`).
 
-## Shared imports
+## Environment
 
-| File | Use it for |
-|------|------------|
-| `lib/bootstrap.js` | `import '#lib/bootstrap.js'` — loads root `.env` |
-| `lib/paths.js` | `dataFile('refunds.txt')` and `projectRoot` |
+| Piece | Role |
+|------|------|
+| `load-env.js` | `dotenv.config` for `.env` at repo root |
+| `import '#load-env'` | First line in every module script |
 
-Configured in `package.json` → `"imports": { "#lib/*": "./lib/*" }`.
+Configured in `package.json` → `"imports": { "#load-env": "./load-env.js" }`.
 
 ## npm scripts
 
@@ -31,8 +30,9 @@ Configured in `package.json` → `"imports": { "#lib/*": "./lib/*" }`.
 Every lesson README includes:
 
 1. **What this module is**  
-2. **Learn**  
-3. **Outcomes**  
-4. **Run** (+ **SDK** line)
+2. **What you’ll learn**  
+3. **After you finish**  
+4. **What the code does**  
+5. **Run** (+ **Words to know**)
 
 Deep dives: [concepts.md](concepts.md).

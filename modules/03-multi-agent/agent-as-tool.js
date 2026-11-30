@@ -1,8 +1,6 @@
-import '#lib/bootstrap.js';
-import { dataFile } from '#lib/paths.js';
+import '#load-env';
 import { Agent, tool, run } from '@openai/agents';
 import { z } from 'zod';
-import fs from 'node:fs/promises';
 
 const fetchAvailablePlans = tool({
   name: 'fetch_available_plans',
@@ -25,11 +23,8 @@ const processRefund = tool({
     reason: z.string().describe('reason for refund'),
   }),
   execute: async function ({ customerId, reason }) {
-    await fs.appendFile(
-      dataFile('refunds.txt'),
-      `Refund for Customer having ID ${customerId} for ${reason}`,
-      'utf-8'
-    );
+    const line = `Refund for Customer having ID ${customerId} for ${reason}`;
+    console.log(`[refund audit] ${line}`);
     return { refundIssued: true };
   },
 });

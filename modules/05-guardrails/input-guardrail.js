@@ -1,4 +1,4 @@
-import '#lib/bootstrap.js';
+import '#load-env';
 import { Agent, run, InputGuardrailTripwireTriggered } from '@openai/agents';
 import { z } from 'zod';
 

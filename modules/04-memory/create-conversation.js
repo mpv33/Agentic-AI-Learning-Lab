@@ -1,4 +1,4 @@
-import '#lib/bootstrap.js';
+import '#load-env';
 import { OpenAI } from 'openai';
 
 const client = new OpenAI();

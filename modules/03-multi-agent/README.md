@@ -18,14 +18,14 @@ A fake **internet company** demo. Two patterns: ask a **refund expert as one too
 
 - Decide: “call an expert” vs “switch to another agent”  
 - Build a simple router (reception → sales or refunds)  
-- See refund records appended in `data/refunds.txt`
+- See refund audits in the console (`[refund audit]` log)
 
 ## What the code does
 
 ### `agent-as-tool.js` — run with `npm run module:03a`
 
 - **`fetch_available_plans`:** returns 3 fake plans (₹399, ₹999, ₹1499).  
-- **`process_refund`:** writes one line to **`data/refunds.txt`**.  
+- **`process_refund`:** logs an audit line to the console (mock side effect).  
 - **Refund agent** only handles refunds. **Sales agent** has plans + calls refund agent as tool **`refund_expert`**.  
 - **Sample message:** customer wants refund while moving house (`cust123`).  
 - **You see:** final reply text.

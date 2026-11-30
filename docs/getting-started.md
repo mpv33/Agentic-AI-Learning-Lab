@@ -22,7 +22,7 @@ Edit `.env` and set:
 OPENAI_API_KEY=sk-...
 ```
 
-Every script loads this file via `#lib/bootstrap.js` — you do not pass the key on the command line.
+Every script starts with `import '#load-env'` — you do not pass the key on the command line.
 
 ## 3. First run
 

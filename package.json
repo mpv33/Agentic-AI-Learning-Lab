@@ -16,7 +16,7 @@
     "nodejs"
   ],
   "imports": {
-    "#lib/*": "./lib/*"
+    "#load-env": "./load-env.js"
   },
   "scripts": {
     "dev": "node --watch modules/01-fundamentals/hello-agent.js",

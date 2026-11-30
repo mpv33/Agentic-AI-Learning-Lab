@@ -13,14 +13,14 @@ Customize with your name, repo link, and any modules you extended.
 | Area | Evidence in repo |
 |------|------------------|
 | **LLM orchestration** | `run()`, tool loops, history |
-| **Tool design** | Zod schemas, idempotent side effects under `data/` |
+| **Tool design** | Zod schemas, tool side effects (e.g. refund audit log in module 03) |
 | **Multi-agent systems** | Agent-as-tool vs handoffs (module 03) |
 | **Safety** | Input/output guardrails (module 05) |
 | **Stateful agents** | In-memory history + Conversations API (module 04) |
 | **UX / streaming** | `stream: true` (module 06) |
 | **Governance** | Human approval for email tool (module 07) |
 | **Ecosystem integration** | MCP hosted + streamable (module 08) |
-| **Engineering hygiene** | `#lib` bootstrap, Node `imports` map, ESM modules |
+| **Engineering hygiene** | `#load-env`, Node `imports` map, ESM modules |
 
 ## How to present it
 
@@ -47,16 +47,12 @@ flowchart LR
     M5[Guardrails]
     M8[MCP]
   end
-  subgraph shared [lib + data]
-    BOOT[bootstrap.env]
-    DATA[data/refunds.txt]
-  end
-  modules --> BOOT
-  M3 --> DATA
+  ROOT[load-env.js]
+  modules --> ROOT
 ```
 
 - **Why numbered folders?** Curriculum clarity for you and reviewers.
-- **Why `lib/bootstrap.js`?** Examples run from any cwd; `.env` always loads from repo root.
+- **Why `load-env.js`?** Each lesson imports `#load-env` so `.env` always resolves from repo root.
 - **Why not one monolith app?** Each pattern stays isolated—easier to learn, test, and discuss in interviews.
 
 ## Extensions that strengthen a portfolio
@@ -75,7 +71,7 @@ Document extensions in your fork’s README under “## My extensions.”
 
 - SQL and refund flows are **mocks**; guardrails are demos, not audited security.
 - MCP examples depend on third-party GitMCP availability.
-- No persistent auth, rate limiting, or cost controls—call out that you know where they would go (`lib/`, middleware, guardrails).
+- No persistent auth, rate limiting, or cost controls—call out that you know where they would go (middleware, guardrails, your own app layer).
 
 That framing reads as **senior** awareness, not weakness.
 
