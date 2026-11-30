@@ -1,0 +1,36 @@
+{
+  "name": "learn-agentic-ai-sdk",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Labs for the OpenAI Agents SDK (https://openai.github.io/openai-agents-js/) — 01–08 fundamentals → MCP",
+  "license": "ISC",
+  "imports": {
+    "#load-env": "./load-env.js"
+  },
+  "scripts": {
+    "module:01": "node 01-fundamentals/hello-agent.js",
+    "module:02": "node 02-tools/weather-structured-output.js",
+    "module:03a": "node 03-multi-agent/agent-as-tool.js",
+    "module:03b": "node 03-multi-agent/handoffs.js",
+    "module:04a": "node 04-memory/local-history.js",
+    "module:04b": "node 04-memory/create-conversation.js",
+    "module:04c": "node 04-memory/server-conversation.js",
+    "module:05a": "node 05-guardrails/input-guardrail.js",
+    "module:05b": "node 05-guardrails/output-guardrail.js",
+    "module:06a": "node 06-streaming-context/streaming.js",
+    "module:06b": "node 06-streaming-context/run-context.js",
+    "module:07": "node 07-human-in-the-loop/approval-loop.js",
+    "module:08a": "node 08-mcp/hosted-mcp.js",
+    "module:08b": "node 08-mcp/streamable-mcp.js"
+  },
+  "dependencies": {
+    "@openai/agents": "^0.2.1",
+    "axios": "^1.13.1",
+    "dotenv": "^17.2.3",
+    "openai": "^6.9.0",
+    "zod": "^3.25.76"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

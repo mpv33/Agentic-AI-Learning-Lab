@@ -1,67 +1,157 @@
 # Agentic AI Learning Lab
 
-Hands-on learning path for the [OpenAI Agents SDK](https://github.com/openai/openai-agents-js) — eight Node.js modules from `run()` through tools, multi-agent patterns, memory, guardrails, streaming, human approval, and MCP.
+Learn the [OpenAI Agents SDK](https://openai.github.io/openai-agents-js/) in eight short terminal labs, then use every pattern in a live support-desk app.
 
-[![Node.js](https://img.shields.io/badge/Node-%3E%3D18-339933?logo=node.js&logoColor=white)](package.json)
-[![OpenAI Agents SDK](https://img.shields.io/badge/OpenAI-Agents%20SDK-412991)](https://github.com/openai/openai-agents-js)
-[![License: ISC](https://img.shields.io/badge/License-ISC-blue.svg)](LICENSE)
+Educational project. No database. Demo logins. Not affiliated with OpenAI.
 
-SDK reference: [openai.github.io/openai-agents-js](https://openai.github.io/openai-agents-js)
+## What’s in this repo
 
-## Quick start
+Two independent projects. Each has its own `package.json` and `.env` — nothing is configured at the repo root.
+
+```
+.
+├── learn-agentic-ai-sdk/     Labs 01–08 (run in the terminal)
+└── agentdesk-ai/             The product: React UI + Express API + agents
+```
+
+| | Learn | Build |
+|---|--------|--------|
+| Folder | [`learn-agentic-ai-sdk/`](./learn-agentic-ai-sdk/) | [`agentdesk-ai/`](./agentdesk-ai/) |
+| What | Small Node scripts, one idea each | A mock support desk you can click through |
+| Guide | [Labs README](./learn-agentic-ai-sdk/README.md) | [AgentDesk README](./agentdesk-ai/README.md) |
+
+**Suggested path:** run labs **01 → 08**, start AgentDesk, then open [localhost:5173/lab](http://localhost:5173/lab) and match each screen to the lab you just ran.
+
+## What you need
+
+- Node.js **18+**
+- An [OpenAI API key](https://platform.openai.com/api-keys)
 
 ```bash
+cp learn-agentic-ai-sdk/.env.example learn-agentic-ai-sdk/.env
+cp agentdesk-ai/.env.example agentdesk-ai/.env
+# put OPENAI_API_KEY in both files
+```
+
+---
+
+## 1. Labs — `learn-agentic-ai-sdk`
+
+Eight numbered folders. Each has a short README and one or two scripts. Run them in order.
+
+```bash
+cd learn-agentic-ai-sdk
 npm install
-cp .env.example .env    # OPENAI_API_KEY=...
 npm run module:01
 ```
 
-Node **18+**. Full sequence: [docs/learning-path.md](docs/learning-path.md). For module 04, run `module:04b`, add `OPENAI_CONVERSATION_ID` to `.env`, then `module:04c`.
+Then `module:02`, `module:03a`, `module:03b`, … through `module:08b`.
 
-## Modules
+| Lab | Folder | In one sentence |
+|-----|--------|-----------------|
+| **01** | [01-fundamentals](./learn-agentic-ai-sdk/01-fundamentals/) | Create an agent, send a message, print the reply |
+| **02** | [02-tools](./learn-agentic-ai-sdk/02-tools/) | Let the agent call your JavaScript (weather + JSON) |
+| **03** | [03-multi-agent](./learn-agentic-ai-sdk/03-multi-agent/) | One agent calls another, or transfers the whole chat |
+| **04** | [04-memory](./learn-agentic-ai-sdk/04-memory/) | Remember earlier turns (local history or an OpenAI conversation id) |
+| **05** | [05-guardrails](./learn-agentic-ai-sdk/05-guardrails/) | Block off-topic questions and unsafe answers |
+| **06** | [06-streaming-context](./learn-agentic-ai-sdk/06-streaming-context/) | Stream tokens as they arrive; tools read trusted user context |
+| **07** | [07-human-in-the-loop](./learn-agentic-ai-sdk/07-human-in-the-loop/) | Pause a tool until a human says yes or no |
+| **08** | [08-mcp](./learn-agentic-ai-sdk/08-mcp/) | Connect an MCP server (GitMCP) |
 
-| # | Topic | Command | Details |
-|---|--------|---------|---------|
-| 01 | Fundamentals | `npm run module:01` | [README](modules/01-fundamentals/README.md) |
-| 02 | Tools & structured output | `npm run module:02` | [README](modules/02-tools/README.md) |
-| 03 | Multi-agent | `module:03a` · `module:03b` | [README](modules/03-multi-agent/README.md) |
-| 04 | Memory & conversations | `module:04a`–`04c` | [README](modules/04-memory/README.md) |
-| 05 | Guardrails | `module:05a` · `module:05b` | [README](modules/05-guardrails/README.md) |
-| 06 | Streaming & context | `module:06a` · `module:06b` | [README](modules/06-streaming-context/README.md) |
-| 07 | Human approval | `npm run module:07` | [README](modules/07-human-in-the-loop/README.md) |
-| 08 | MCP | `module:08a` · `module:08b` | [README](modules/08-mcp/README.md) |
-
-Run in order **01 → 08**. Script catalog: [docs/examples.md](docs/examples.md). Index: [modules/README.md](modules/README.md).
-
-## Repository layout
-
-```
-modules/      Lessons (01–08) and per-module READMEs
-load-env.js   Loads repo-root .env (`import '#load-env'` in each script)
-docs/         Learning path, concepts, portfolio guide
-```
-
-## Environment
-
-| Variable | Required | Notes |
-|----------|----------|--------|
-| `OPENAI_API_KEY` | Yes | All modules |
-| `OPENAI_CONVERSATION_ID` | For 04c | From `npm run module:04b` |
-| `AUTOSEND_API_KEY` | No | Real email send in module 07 |
-
-**Stack:** ESM · `@openai/agents` · `zod` · `dotenv` · `axios` · `openai`
-
-## Documentation
-
-| Guide | Use when |
-|-------|----------|
-| [Getting started](docs/getting-started.md) | First run |
-| [Learning path](docs/learning-path.md) | Step-by-step course |
-| [Concepts](docs/concepts.md) | SDK term lookup |
-| [Portfolio](docs/portfolio.md) | Resume / demo script |
-
-Educational project; not affiliated with OpenAI. Not production-hardened — complement with [official SDK documentation](https://openai.github.io/openai-agents-js).
+Commands for every script: [learn-agentic-ai-sdk/README.md](./learn-agentic-ai-sdk/README.md).
 
 ---
+
+## 2. Product — `agentdesk-ai`
+
+A mock support desk. Customers ask about orders and refunds. Admins approve money and email. All of it is built with the same eight SDK patterns.
+
+```
+You (browser)  →  Express API  →  Reception agent
+                                      │
+                         hands off →  Order / Refund / Analytics
+                    or asks as a tool → refund expert / email specialist
+
+Refunds and outbound email wait for an admin in the Approval Center.
+```
+
+```bash
+cd agentdesk-ai
+npm install && npm run install:all
+npm run dev
+```
+
+| | URL |
+|---|-----|
+| App | [localhost:5173](http://localhost:5173) |
+| Lab map | [localhost:5173/lab](http://localhost:5173/lab) |
+| API | [localhost:5000/api/health](http://localhost:5000/api/health) |
+
+### Demo logins
+
+| Role | Email | Password |
+|------|-------|----------|
+| Customer | `customer@agentdesk.dev` | `Customer@123` |
+| Admin | `admin@agentdesk.dev` | `Admin@123` |
+
+Customer **John** (`CUST001`) has order **ORD101** — a MacBook Pro, `$1999`, delivered, refund-eligible.
+
+### Try this
+
+1. Log in as **customer** → Chat: *Show me my latest order*
+2. Chat: *I received a damaged MacBook. I want a refund.*
+3. Log in as **admin** → Approval Center → approve or reject
+4. Admin chat: *Generate a report of total orders and refunds*
+5. Open `/lab` and click each concept — it fills a prompt and takes you to the right page
+
+**Pages:** Chat · Orders · Refunds · Approvals · Agent Monitor · Analytics · Integrations · SDK Lab
+
+Data lives in memory. Restarting the API clears chats and pending approvals.
+
+Stack and extra docs: [agentdesk-ai/README.md](./agentdesk-ai/README.md).
+
+---
+
+## Lab → what you see in AgentDesk
+
+Same idea in the terminal, then in the product.
+
+| Lab | You learned | In AgentDesk |
+|-----|-------------|--------------|
+| **01** | Agent + `run()` | Every chat message hits Reception first |
+| **02** | Tools + structured JSON | Order, refund, and KPI cards |
+| **03** | Handoff vs agent-as-tool | Reception routes to specialists |
+| **04** | Conversation history | Chat threads in the sidebar |
+| **05** | Input / output guards | Off-topic and unsafe refunds are blocked |
+| **06** | Streaming + run context | Live tokens; tools use your login (name, role, customer id) |
+| **07** | Human approval | Approval Center for refunds and email |
+| **08** | MCP | Integrations page → GitMCP |
+
+---
+
+## Folder map
+
+```
+.
+├── README.md                      ← you are here
+├── LICENSE
+├── learn-agentic-ai-sdk/
+│   ├── 01-fundamentals/
+│   ├── 02-tools/
+│   ├── 03-multi-agent/
+│   ├── 04-memory/
+│   ├── 05-guardrails/
+│   ├── 06-streaming-context/
+│   ├── 07-human-in-the-loop/
+│   └── 08-mcp/
+└── agentdesk-ai/
+    ├── frontend/                  React + Vite (port 5173)
+    ├── backend/                   Express + agents (port 5000)
+    └── docs/                      Architecture, API, workflows
+```
+
+AgentDesk deep-dives: [`agentdesk-ai/docs/`](./agentdesk-ai/docs/).
+
+## License
 
 [ISC](LICENSE)
